@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.analyzers" Version="1.20.0" PrivateAssets="all" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" PrivateAssets="all" />
+    <ProjectReference Include="../../src/Planning/Planning.csproj" />
+    <Compile Include="../../examples/Planning.Demo/Samples.cs" Link="Samples.cs" />
+    <Compile Include="../../src/Planning.Desktop/Workspace.cs;../../src/Planning.Desktop/Report.cs;../../src/Planning.Desktop/Labels.cs" Link="Desktop/%(Filename)%(Extension)" />
+    <Compile Include="../../src/Planning.Desktop/RemoteWorkspace.cs;../../src/Planning.Desktop/ConnectionSettings.cs" Link="Desktop/%(Filename)%(Extension)" />
+    <Compile Include="../../src/Planning.Desktop/RedmineFixture.cs" Link="Desktop/RedmineFixture.cs" />
+    <Compile Include="../../src/Planning.Desktop/Trial.cs;../../src/Planning.Desktop/TrialModels.cs" Link="Desktop/%(Filename)%(Extension)" />
+    <Compile Include="../../src/Planning.Desktop/TrialFixture.cs" Link="Desktop/TrialFixture.cs" />
+    <Compile Include="../../src/Planning.Desktop/CapacityRules.cs;../../src/Planning.Desktop/WorkforceFile.cs" Link="Desktop/%(Filename)%(Extension)" />
+    <Compile Include="../../src/Planning.Desktop/DailyRecord.cs;../../src/Planning.Desktop/DailyReview.cs" Link="Desktop/%(Filename)%(Extension)" />
+    <Compile Include="../../src/Planning.Desktop/DeliveryStudy.cs" Link="Desktop/DeliveryStudy.cs" />
+    <Compile Include="../../src/Planning.Desktop/WbsOutput.cs;../../src/Planning.Desktop/WbsDraft.cs" Link="Desktop/%(Filename)%(Extension)" />
+    <Compile Include="../../src/Planning.Desktop/CalibrationStudy.cs" Link="Desktop/CalibrationStudy.cs" />
+    <Compile Include="../../src/Planning.Desktop/RiskStudy.cs" Link="Desktop/RiskStudy.cs" />
+    <Compile Include="../../src/Planning.Desktop/RankingStudy.cs" Link="Desktop/RankingStudy.cs" />
+  </ItemGroup>
+</Project>

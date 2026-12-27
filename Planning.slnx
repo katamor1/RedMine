@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="src/Planning/Planning.csproj" />
+  <Project Path="src/Planning.Desktop/Planning.Desktop.csproj" />
+  <Project Path="examples/Planning.Demo/Planning.Demo.csproj" />
+  <Project Path="tests/Planning.Tests/Planning.Tests.csproj" />
+  <Project Path="tests/Redmine.Pilot/Redmine.Pilot.csproj" />
+</Solution>

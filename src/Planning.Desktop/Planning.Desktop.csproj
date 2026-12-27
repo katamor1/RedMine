@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>Replan</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Redmine.Pilot" />
+    <ProjectReference Include="../Planning/Planning.csproj" />
+    <Compile Include="../../examples/Planning.Demo/Samples.cs" Link="Samples.cs" />
+  </ItemGroup>
+</Project>

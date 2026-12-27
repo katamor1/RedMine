@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <InternalsVisibleTo Include="Replan" />
+    <InternalsVisibleTo Include="Planning.Tests" />
+  </ItemGroup>
+</Project>
